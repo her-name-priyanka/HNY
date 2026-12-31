@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little New Year Magic ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+:root{--ink:#49334f;--pink:#ff8fbd;--peach:#ffc49e;--lav:#c9b8ff;--blue:#a9dcff;--cream:#fff9f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff0f6,#fff8e9 48%,#eff5ff);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1.2px,transparent 1.2px);background-size:23px 23px;z-index:-1}
+nav{position:fixed;top:15px;left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:7px;padding:8px;background:#ffffffb8;backdrop-filter:blur(12px);border:1px solid #fff;border-radius:50px;box-shadow:0 8px 30px #b78ca522}
+nav a{color:var(--ink);text-decoration:none;font-size:12px;padding:9px 14px;border-radius:30px}nav a:hover{background:#ffe1ed}
+section{padding:95px 22px;max-width:1050px;margin:auto}.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding-top:110px;position:relative}
+.hero-inner{max-width:760px;position:relative}.eyebrow{display:inline-block;background:#fff;border:1px solid #ffe0ec;border-radius:30px;padding:9px 16px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;box-shadow:0 6px 20px #e7a8c522}
+h1{font:clamp(48px,9vw,94px)/1.08 'Playfair Display',serif;margin:25px 0 15px;letter-spacing:-3px}h1 span{font-family:'Pacifico';font-weight:400;color:#f17da9;display:block;font-size:.83em;letter-spacing:-2px}
+.sub{font-size:clamp(15px,2.3vw,19px);line-height:1.8;max-width:570px;margin:0 auto;color:#775e78}
+.btn{border:0;cursor:pointer;border-radius:40px;padding:14px 22px;font:600 14px 'DM Sans';color:white;background:linear-gradient(110deg,#f47eaa,#ad91f3);box-shadow:0 9px 20px #d68dbb55;transition:.25s;display:inline-block;text-decoration:none}.btn:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 13px 25px #d68dbb66}.btn.secondary{background:#fff;color:#805b83;border:1px solid #f3d9e7;box-shadow:0 7px 18px #c9a8b522}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.scribble{position:absolute;font-size:clamp(30px,5vw,55px);animation:float 4s ease-in-out infinite}.s1{left:-8%;top:13%}.s2{right:-7%;top:20%;animation-delay:-1s}.s3{left:5%;bottom:4%;animation-delay:-2s}.s4{right:4%;bottom:0;animation-delay:-.5s}
+@keyframes float{50%{transform:translateY(-17px) rotate(12deg)}}@keyframes bob{50%{transform:translateY(-9px)}}@keyframes pulse{50%{transform:scale(1.06)}}
+.section-title{text-align:center;font:clamp(32px,5vw,48px) 'Playfair Display';margin:0 0 12px}.section-lead{text-align:center;color:#876f87;margin:0 auto 38px;line-height:1.7}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.memory{background:#fff;padding:22px 20px;border-radius:22px;box-shadow:0 12px 30px #a87b9b18;border:1px solid #fff;transform:rotate(var(--r));transition:.25s}.memory:hover{transform:translateY(-7px) rotate(0)}.memory .emoji{font-size:32px}.memory h3{font:20px 'Playfair Display';margin:12px 0 7px}.memory p{font-size:13px;line-height:1.7;color:#806e81;margin:0}
+.note-wrap{max-width:690px;margin:auto;background:#fff;border-radius:28px;padding:35px;box-shadow:0 20px 60px #a87b9b20;position:relative;text-align:center;border:1px solid #fff}.note-wrap:before{content:"";position:absolute;inset:10px;border:1px dashed #f2c6d9;border-radius:20px;pointer-events:none}.note-wrap>*{position:relative}.letter{font:italic 19px/1.9 'Playfair Display';color:#72566f;max-width:520px;margin:20px auto;min-height:80px}.hidden{display:none!important}
+.wish-box{display:flex;gap:10px;max-width:500px;margin:20px auto 0}.wish-box input{flex:1;min-width:0;border:1px solid #efd7e4;border-radius:30px;padding:13px 17px;font:14px 'DM Sans';outline:none;background:#fffafd;color:var(--ink)}.wish-box input:focus{border-color:#ed91b8}
+footer{text-align:center;padding:35px 20px 55px;color:#927b91;font-size:12px}.heart{position:fixed;bottom:-30px;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:.8}@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}.piece{position:absolute;top:-20px;width:9px;height:15px;animation:fall 3.2s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(780deg)}}
+.sparkle{display:inline-block;animation:pulse 1.6s infinite}.countdown{display:flex;justify-content:center;gap:10px;margin:27px 0}.time{background:#ffffffb8;border:1px solid white;border-radius:16px;padding:12px 15px;min-width:68px;box-shadow:0 7px 20px #a87b9b13}.time strong{display:block;font:25px 'Playfair Display'}.time small{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#987e98}
+@media(max-width:650px){section{padding:75px 18px}.memory-grid{grid-template-columns:1fr}.memory{transform:none}.scribble{opacity:.6}.s1{left:0}.s2{right:0}.note-wrap{padding:28px 22px}.countdown{gap:5px}.time{min-width:58px;padding:10px}}
+</style>
+</head>
+<body>
+<div id="confetti"></div>
+<nav><a href="#home">Home ✨</a><a href="#little-things">Little things</a><a href="#letter">A note for you</a></nav>
+<main>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div class="scribble s1">🌷</div><div class="scribble s2">🦋</div><div class="scribble s3">💌</div><div class="scribble s4">⭐</div>
+  <div class="eyebrow">✦ a tiny website, a big warm wish ✦</div>
+  <h1>Happyyy New Year<span>to my favourite human!</span></h1>
+  <p class="sub">A brand new year, a thousand little possibilities, and one person I hope gets all the happiness in the world. Yep. That's you. ♡</p>
+  <div class="countdown" aria-label="New year countdown"><div class="time"><strong id="days">00</strong><small>Days</small></div><div class="time"><strong id="hours">00</strong><small>Hours</small></div><div class="time"><strong id="mins">00</strong><small>Minutes</small></div><div class="time"><strong id="secs">00</strong><small>Seconds</small></div></div>
+  <div class="hero-actions"><button class="btn" onclick="celebrate()">Make a little magic ✨</button><a class="btn secondary" href="#letter">Open your surprise 💌</a></div>
+ </div>
+</section>
+<section id="little-things">
+ <h2 class="section-title">A few wishes, just for you</h2><p class="section-lead">May this year be gentle with your heart and ridiculously good to you.</p>
+ <div class="memory-grid">
+  <article class="memory" style="--r:-2deg"><div class="emoji">🌈</div><h3>More reasons to smile</h3><p>May ordinary days turn into lovely stories, and may laughter find you even on the most random Tuesdays.</p></article>
+  <article class="memory" style="--r:1.5deg"><div class="emoji">🪄</div><h3>Dreams coming true</h3><p>I hope you surprise yourself with how far you go. Big dreams, brave little steps, and beautiful wins.</p></article>
+  <article class="memory" style="--r:-1deg"><div class="emoji">🧸</div><h3>Soft, peaceful days</h3><p>More calm mornings, warm hugs, good food, deep sleep, and people who make life feel lighter.</p></article>
+ </div>
+</section>
+<section id="letter">
+ <h2 class="section-title">A little something for you <span class="sparkle">💗</span></h2><p class="section-lead">Psst… there's a note hiding in this tiny envelope.</p>
+ <div class="note-wrap">
+  <div style="font-size:48px;animation:bob 2s infinite">💌</div>
+  <h3 style="font:24px 'Playfair Display';margin:12px 0">To someone wonderful…</h3>
+  <p class="letter" id="letterText">I hope you remember how special you are, not just today, but on every ordinary day too.</p>
+  <button class="btn" id="openBtn" onclick="openLetter()">Unfold the little letter ♡</button>
+  <div id="extra" class="hidden"><p class="letter">Thank you for being a lovely part of this world. I hope the new year brings you unexpected joy, people who understand you, opportunities that excite you, and countless moments that make you think, “life is actually so beautiful.”</p><p style="font:italic 16px 'Playfair Display';color:#e17ba5">Here's to you, and all the magic ahead. ♡</p></div>
+ </div>
+</section>
+<section>
+ <h2 class="section-title">Send a wish into the universe 🌙</h2><p class="section-lead">Make a tiny wish for the year ahead. The universe is listening (probably with sparkles).</p>
+ <div class="wish-box"><input id="wish" maxlength="90" placeholder="This year, I wish for…"><button class="btn" onclick="sendWish()">Send ✨</button></div>
+ <p id="wishReply" style="text-align:center;min-height:25px;color:#a46b91;font:italic 16px 'Playfair Display'"></p>
+</section>
+</main>
+<footer>Made with an unreasonable amount of sparkle, and a little bit of love. ♡<br><span id="yearLine"></span></footer>
+<script>
+const target=new Date('January 1, 2027 00:00:00').getTime();
+function tick(){let d=Math.max(0,target-Date.now());let vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));if(d===0)document.querySelector('.countdown').innerHTML='<div class="eyebrow">🎉 IT’S 2027! HAPPY NEW YEAR! 🎉</div>'}
+tick();setInterval(tick,1000);document.getElementById('yearLine').textContent='A little hello to 2027 • Made for someone special';
+function openLetter(){document.getElementById('extra').classList.toggle('hidden');let b=document.getElementById('openBtn');b.textContent=document.getElementById('extra').classList.contains('hidden')?'Unfold the little letter ♡':'Fold it back ♡';if(!document.getElementById('extra').classList.contains('hidden'))celebrate()}
+function sendWish(){let v=document.getElementById('wish').value.trim();let out=document.getElementById('wishReply');if(!v){out.textContent='Psst… type your wish first! 💫';return}out.textContent='Wish sent into the universe: “'+v+'” ✨ May it find its way to you.';document.getElementById('wish').value='';celebrate()}
+function celebrate(){let root=document.getElementById('confetti');let colors=['#ff8fbd','#ffd36e','#bba5ff','#8ed8ee','#a9d99b','#ffad8a'];for(let i=0;i<95;i++){let p=document.createElement('i');p.className='piece';p.style.left=Math.random()*100+'%';p.style.background=colors[Math.floor(Math.random()*colors.length)];p.style.animationDelay=Math.random()*.8+'s';p.style.transform='rotate('+Math.random()*360+'deg)';root.appendChild(p);setTimeout(()=>p.remove(),4200)}}
+function heart(){let h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✧','✨'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*22)+'px';h.style.color=['#f58bb5','#b49af2','#f6b66f'][Math.floor(Math.random()*3)];h.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),15000)}setInterval(heart,850);
+</script>
+</body></html>
